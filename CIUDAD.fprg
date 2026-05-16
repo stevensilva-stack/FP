@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="CICLOS"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-15 11:59:29 a.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNS0wODswNzowMzo0MSBwLuKAr20uOzExMjI5"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNS0xNTsxMTo1OToyOSBhLuKAr20uOzM7MTEzMzQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, Cantidad" type="Integer" array="False" size=""/>
+            <input variable="Cantidad"/>
+            <for variable="i" start="1" end="Cantidad" direction="inc" step="1">
+                <call expression="HacerCasa()"/>
+            </for>
+        </body>
+    </function>
+    <function name="HacerCasa" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="Largo, Ancho, Tama&#241;o" type="Real" array="False" size=""/>
+            <assign variable="Tama&#241;o" expression="random(100)"/>
+            <assign variable="Ancho" expression="Tama&#241;o*5"/>
+            <assign variable="Largo" expression="Tama&#241;o*5"/>
+            <call expression="HacerRectangulo(Ancho, Largo)"/>
+            <forward expression="largo" pen="down"/>
+            <call expression="HacerTriangulo(Ancho)"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Largo" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="(Ancho/8)*3" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <call expression="HacerRectangulo(Ancho/4, Largo/4)"/>
+            <forward expression="(Ancho/8)*5" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="(Ancho/8)*2" pen="up"/>
+            <turn expression="90" rotate="right"/>
+            <call expression="HacerRectangulo(Ancho/4, Largo/4)"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="(Ancho/8)*4" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <call expression="HacerRectangulo(Ancho/4, Largo/4)"/>
+            <turn expression="180" rotate="right"/>
+            <forward expression="(Ancho/8)*5" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="(Ancho/8)*3" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Largo" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Largo" pen="down"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="Ancho*(SQRT(2))/2" pen="down"/>
+            <turn expression="135" rotate="right"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="Ancho*(SQRT(2))/2" pen="down"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="(Ancho/8)*4" pen="up"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="(Ancho/8)*5" pen="up"/>
+            <call expression="HacerRectangulo(Ancho/4, Largo/4)"/>
+            <turn expression="180" rotate="right"/>
+            <forward expression="(Ancho/8)*2" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <call expression="HacerRectangulo(Ancho/4, Largo/4)"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="(Ancho/8)*3" pen="up"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="(Ancho/8)*4" pen="down"/>
+            <turn expression="180" rotate="left"/>
+        </body>
+    </function>
+    <function name="HacerRectangulo" type="None" variable="">
+        <parameters>
+            <parameter name="W" type="Real" array="False"/>
+            <parameter name="H" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="I" type="Integer" array="False" size=""/>
+            <for variable="I" start="1" end="2" direction="inc" step="1">
+                <forward expression="H" pen="down"/>
+                <turn expression="90" rotate="right"/>
+                <forward expression="W" pen="down"/>
+                <turn expression="90" rotate="right"/>
+            </for>
+        </body>
+    </function>
+    <function name="HacerTriangulo" type="None" variable="">
+        <parameters>
+            <parameter name="Ancho" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <turn expression="45" rotate="right"/>
+            <forward expression="Ancho*(SQRT(2))/2" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho*(SQRT(2))/2" pen="down"/>
+            <turn expression="135" rotate="right"/>
+            <forward expression="Ancho" pen="down"/>
+        </body>
+    </function>
+</flowgorithm>

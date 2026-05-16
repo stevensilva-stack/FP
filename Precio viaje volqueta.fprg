@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Precio viaje volqueta"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-17 09:32:32 p.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0xNzswODo0MDo1OSBwLuKAr20uOzExMjM5"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0xNzswOTozMjozMiBwLuKAr20uOzE7MTEzNDA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ValorMetroCubico, Distancia, Precio" type="Integer" array="False" size=""/>
+            <declare name="preciometrocubico, precioporkm" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite el costo por metro cubico&quot;" newline="True"/>
+            <input variable="preciometrocubico"/>
+            <output expression="&quot;Digite el costo por km&quot;" newline="True"/>
+            <input variable="precioporkm"/>
+            <output expression="&quot;Digite la distancia&quot;" newline="True"/>
+            <input variable="Distancia"/>
+            <output expression="&quot;Digite metros cubicos&quot;" newline="True"/>
+            <input variable="ValorMetroCubico"/>
+            <assign variable="Precio" expression="(ValorMetroCubico*Distancia)+(preciometrocubico*precioporkm)"/>
+            <output expression="&quot;El valor de su viaje es de &quot; &amp; Precio" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="TEOREMA DE PITAGORAS"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 04:29:27 p.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNDoxOToxNSBwLuKAr20uOzExMjMx"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNDoyOToyNyBwLuKAr20uOzE7MTEzNDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="hipotenusa, catetoA, catetoB" type="Real" array="False" size=""/>
+            <output expression="&quot;Ingresa el valor del cateto A&quot;" newline="True"/>
+            <input variable="catetoA"/>
+            <output expression="&quot;Ingresa valor cateto B&quot;" newline="True"/>
+            <input variable="catetoB"/>
+            <assign variable="hipotenusa" expression="sqrt(catetoA^2+catetoB^2)"/>
+            <output expression="&quot;La hipotenusa del triangulo equivale a &quot; &amp; hipotenusa" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

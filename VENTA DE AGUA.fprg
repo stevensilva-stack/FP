@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="VENTA DE AGUA"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 04:48:02 p.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNDoyOTozNyBwLuKAr20uOzExMjM2"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNDo0ODowMiBwLuKAr20uOzE7MTEzMzc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Metrocubico, Precioxmetro, total" type="Real" array="False" size=""/>
+            <assign variable="precioxmetro" expression="100000"/>
+            <output expression="&quot;Ingrese cantidad de agua en metroscubicos&quot;" newline="True"/>
+            <input variable="Metrocubico"/>
+            <assign variable="total" expression="precioxmetro*Metrocubico"/>
+            <output expression="&quot;Su total a pagar es de $ &quot; &amp; total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="DISTANCIAS"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 05:16:21 p.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNDo1MzoyMiBwLuKAr20uOzExMjI3"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0yNDswNToxNjoyMSBwLuKAr20uOzE7MTEzMzQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Distancia, Tiempo, velocidad, Minutos, horas, mnts" type="Real" array="False" size=""/>
+            <output expression="&quot;Ingrese la distancia (km) &quot;" newline="True"/>
+            <input variable="Distancia"/>
+            <output expression="&quot;Ingrese velocidad (km/h) &quot;" newline="True"/>
+            <input variable="velocidad"/>
+            <assign variable="Tiempo" expression="Distancia/velocidad"/>
+            <assign variable="Minutos" expression="Tiempo*60"/>
+            <output expression="&quot;El tiempo necesariio para su recorrer viaje en horas es de &quot; &amp; Tiempo" newline="True"/>
+            <output expression="&quot;El tiempo necesario para recorrer su viaje en minutos es de  &quot; &amp; Minutos" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

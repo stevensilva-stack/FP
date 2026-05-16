@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="HOSPEDAJE"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-17 08:41:22 p.&#8239;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0xNzswMzo0OToxNSBwLuKAr20uOzExMjM1"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZTS0NQVE87MjAyNi0wNC0xNzswODo0MToyMiBwLuKAr20uOzE7MTEzMzg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="tipoHabitacion" type="String" array="False" size=""/>
+            <declare name="Dias" type="Integer" array="False" size=""/>
+            <declare name="PrecioFinal, PrecioVentilador, PrecioAire, PrecioEstandar" type="Real" array="False" size=""/>
+            <assign variable="PrecioAire" expression="80000"/>
+            <assign variable="PrecioVentilador" expression="60000"/>
+            <assign variable="PrecioEstandar" expression="120000"/>
+            <output expression="&quot;Seleccione tipoHabitacion Aire, Ventilador, Estandar&quot;" newline="True"/>
+            <input variable="tipoHabitacion"/>
+            <output expression="&quot;Cuantos dias se hospedara&quot;" newline="True"/>
+            <input variable="Dias"/>
+            <if expression="tipoHabitacion==&quot;Aire&quot;">
+                <then>
+                    <assign variable="PrecioFinal" expression="Dias*80000+10000"/>
+                </then>
+                <else>
+                    <if expression="tipoHabitacion==&quot;Ventilador&quot;">
+                        <then>
+                            <assign variable="PrecioFinal" expression="Dias*60000+10000"/>
+                        </then>
+                        <else>
+                            <if expression="tipoHabitacion==&quot;Estandar&quot;">
+                                <then>
+                                    <assign variable="PrecioFinal" expression="Dias*120000+10000"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;El valor a pagar de la habitacion seleccionada mas el pago del seguro obligatorio es:&quot; &amp; PrecioFinal" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
